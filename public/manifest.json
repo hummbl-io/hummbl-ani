@@ -1,0 +1,9 @@
+{
+  "name": "HUMMBL ANI",
+  "short_name": "ANI",
+  "description": "Artificial Narrow Intelligence Taxonomy & System Design",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0f17",
+  "theme_color": "#12633c"
+}

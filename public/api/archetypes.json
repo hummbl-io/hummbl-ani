@@ -1,0 +1,34 @@
+[
+  {
+    "id": "linter",
+    "name": "Code Linter & AST Analyzer",
+    "default_sla_ms": 150,
+    "max_mem_mb": 64,
+    "risk_profile": "Very Low",
+    "description": "Parses source code into AST, enforces lint rules, and returns deterministic diagnostic JSON."
+  },
+  {
+    "id": "sql_sanitizer",
+    "name": "SQL Query Sanitizer & Plan Verifier",
+    "default_sla_ms": 80,
+    "max_mem_mb": 32,
+    "risk_profile": "Low",
+    "description": "Validates SQL AST, strips unsafe injection vectors, and asserts read-only query semantics."
+  },
+  {
+    "id": "ner_masker",
+    "name": "PII & Entity Masker",
+    "default_sla_ms": 250,
+    "max_mem_mb": 128,
+    "risk_profile": "Medium",
+    "description": "Identifies sensitive personal identifiers and masks them with cryptographic HMAC tokens."
+  },
+  {
+    "id": "anomaly_detector",
+    "name": "Time-Series Anomaly Detector",
+    "default_sla_ms": 400,
+    "max_mem_mb": 256,
+    "risk_profile": "Medium",
+    "description": "Calculates rolling Z-scores and IQR bounds across telemetry streams to flag outliers."
+  }
+]

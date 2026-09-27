@@ -1,0 +1,133 @@
+{
+  "title": "HUMMBL ANI \u2014 Artificial Narrow Intelligence",
+  "version": "0.1.0",
+  "subdomain": "ani.hummbl.dev",
+  "status": "active",
+  "thesis": "Artificial narrow intelligence taxonomy, evaluation notes, and bounded-domain system design. Defines the ANI tier in HUMMBL's intelligence taxonomy with stdlib-only, dependency-free, and embeddable principles.",
+  "conceptual_vocabulary": [
+    {
+      "term": "Governance",
+      "definition": "The framework of receipts, identity, roles, laws, and evidence that governs agent actions."
+    },
+    {
+      "term": "Receipt",
+      "definition": "A structured, signed record that an action affecting shared state occurred."
+    },
+    {
+      "term": "Admission",
+      "definition": "The gated process by which candidate state becomes durable state."
+    },
+    {
+      "term": "Krineia",
+      "definition": "The append-only, SHA-256-chained receipt system that proves governance happened."
+    }
+  ],
+  "principles": [
+    {
+      "id": "PRIN-1",
+      "name": "Stdlib-First",
+      "desc": "Prefer Python stdlib over third-party dependencies where possible."
+    },
+    {
+      "id": "PRIN-2",
+      "name": "Proven Before Shipped",
+      "desc": "Primitives are extracted from production use, not purely theoretical."
+    },
+    {
+      "id": "PRIN-3",
+      "name": "Receipts-First",
+      "desc": "Agents post verifiable evidence before claiming task completion."
+    },
+    {
+      "id": "PRIN-4",
+      "name": "Fast-Fail, Never Hang",
+      "desc": "Systems degrade gracefully under strict timeouts rather than blocking indefinitely."
+    },
+    {
+      "id": "PRIN-5",
+      "name": "Provider-Neutral",
+      "desc": "Root governance is model-, provider-, and vendor-neutral."
+    },
+    {
+      "id": "PRIN-6",
+      "name": "No AI Attribution",
+      "desc": "AI agents may assist but must not be credited in Git commit authorship metadata."
+    }
+  ],
+  "primitives": [
+    {
+      "id": "PRIM-01",
+      "name": "ANI Taxonomy Definitions",
+      "category": "Classification",
+      "summary": "Formal classification of narrow AI systems across perception, structured reasoning, schema extraction, and bounded actuation with zero emergent agency."
+    },
+    {
+      "id": "PRIM-02",
+      "name": "Evaluation Criteria for Narrow AI",
+      "category": "Evaluation",
+      "summary": "Deterministic benchmarks measuring task precision, recall, error bounds, zero-hallucination thresholds, and strict latency SLA guarantees."
+    },
+    {
+      "id": "PRIM-03",
+      "name": "Bounded-Domain System Design Patterns",
+      "category": "Architecture",
+      "summary": "Pure-function task contracts, isolated sandboxing, fail-closed timeouts, and dual-receipt pre/post execution assertions."
+    }
+  ],
+  "patterns": [
+    {
+      "id": "PAT-1",
+      "name": "Pure-Function Task Contracts",
+      "summary": "Every narrow agent operates as an idempotent transformation f(InputSchema) -> OutputSchema with no hidden global state mutations."
+    },
+    {
+      "id": "PAT-2",
+      "name": "Guarded Sandbox Enclosure",
+      "summary": "Strict OS cgroup limits on memory, compute, and disk I/O, coupled with zero unrestricted egress networking."
+    },
+    {
+      "id": "PAT-3",
+      "name": "Dual-Receipt Verification",
+      "summary": "Task begins with an admission claim receipt and closes with an SHA-256 evidence receipt verifying output schema conformance."
+    },
+    {
+      "id": "PAT-4",
+      "name": "Fail-Closed Degradation",
+      "summary": "On timeout, unparseable input, or schema mismatch, the system halts immediately and emits a signed failure receipt rather than hallucinating."
+    }
+  ],
+  "archetypes": [
+    {
+      "id": "linter",
+      "name": "Code Linter & AST Analyzer",
+      "default_sla_ms": 150,
+      "max_mem_mb": 64,
+      "risk_profile": "Very Low",
+      "description": "Parses source code into AST, enforces lint rules, and returns deterministic diagnostic JSON."
+    },
+    {
+      "id": "sql_sanitizer",
+      "name": "SQL Query Sanitizer & Plan Verifier",
+      "default_sla_ms": 80,
+      "max_mem_mb": 32,
+      "risk_profile": "Low",
+      "description": "Validates SQL AST, strips unsafe injection vectors, and asserts read-only query semantics."
+    },
+    {
+      "id": "ner_masker",
+      "name": "PII & Entity Masker",
+      "default_sla_ms": 250,
+      "max_mem_mb": 128,
+      "risk_profile": "Medium",
+      "description": "Identifies sensitive personal identifiers and masks them with cryptographic HMAC tokens."
+    },
+    {
+      "id": "anomaly_detector",
+      "name": "Time-Series Anomaly Detector",
+      "default_sla_ms": 400,
+      "max_mem_mb": 256,
+      "risk_profile": "Medium",
+      "description": "Calculates rolling Z-scores and IQR bounds across telemetry streams to flag outliers."
+    }
+  ]
+}

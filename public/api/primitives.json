@@ -1,0 +1,44 @@
+{
+  "primitives": [
+    {
+      "id": "PRIM-01",
+      "name": "ANI Taxonomy Definitions",
+      "category": "Classification",
+      "summary": "Formal classification of narrow AI systems across perception, structured reasoning, schema extraction, and bounded actuation with zero emergent agency."
+    },
+    {
+      "id": "PRIM-02",
+      "name": "Evaluation Criteria for Narrow AI",
+      "category": "Evaluation",
+      "summary": "Deterministic benchmarks measuring task precision, recall, error bounds, zero-hallucination thresholds, and strict latency SLA guarantees."
+    },
+    {
+      "id": "PRIM-03",
+      "name": "Bounded-Domain System Design Patterns",
+      "category": "Architecture",
+      "summary": "Pure-function task contracts, isolated sandboxing, fail-closed timeouts, and dual-receipt pre/post execution assertions."
+    }
+  ],
+  "patterns": [
+    {
+      "id": "PAT-1",
+      "name": "Pure-Function Task Contracts",
+      "summary": "Every narrow agent operates as an idempotent transformation f(InputSchema) -> OutputSchema with no hidden global state mutations."
+    },
+    {
+      "id": "PAT-2",
+      "name": "Guarded Sandbox Enclosure",
+      "summary": "Strict OS cgroup limits on memory, compute, and disk I/O, coupled with zero unrestricted egress networking."
+    },
+    {
+      "id": "PAT-3",
+      "name": "Dual-Receipt Verification",
+      "summary": "Task begins with an admission claim receipt and closes with an SHA-256 evidence receipt verifying output schema conformance."
+    },
+    {
+      "id": "PAT-4",
+      "name": "Fail-Closed Degradation",
+      "summary": "On timeout, unparseable input, or schema mismatch, the system halts immediately and emits a signed failure receipt rather than hallucinating."
+    }
+  ]
+}
