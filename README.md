@@ -6,7 +6,7 @@ Artificial narrow intelligence taxonomy, evaluation notes, and bounded-domain sy
 
 ## Status
 
-Portfolio hygiene baseline created on 2026-05-26 after the 100-repo HUMMBL Gitea expansion.
+Portfolio hygiene baseline created on 2026-05-26 after the 100-repo HUMMBL repository expansion (originally on Gitea; Gitea since retired — SF-023).
 
 ## Governance
 
