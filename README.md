@@ -20,3 +20,7 @@ Portfolio hygiene baseline created on 2026-05-26 after the 100-repo HUMMBL Gitea
 2. Add the canonical source-of-truth note if this repo mirrors another surface.
 3. Add tests or validation fixtures before any runtime code lands.
 4. Re-run portfolio scoring after the first substantive implementation pass.
+
+## License
+
+Apache License 2.0 — see [LICENSE](LICENSE).
