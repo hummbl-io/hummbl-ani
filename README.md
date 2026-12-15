@@ -10,7 +10,7 @@ Portfolio hygiene baseline created on 2026-05-26 after the 100-repo HUMMBL Gitea
 
 ## Governance
 
-- Maintained under HUMMBL Gitea governance on Anvil.
+- Maintained under HUMMBL governance; canonical repo is github.com/hummbl-io/hummbl-ani.
 - Changes should use branches, pull requests, and bus receipts for consequential updates.
 - Do not add secrets, credentials, private keys, or unreviewed vendor code.
 
