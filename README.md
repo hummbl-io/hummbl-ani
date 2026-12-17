@@ -6,11 +6,11 @@ Artificial narrow intelligence taxonomy, evaluation notes, and bounded-domain sy
 
 ## Status
 
-Portfolio hygiene baseline created on 2026-05-26 after the 100-repo HUMMBL Gitea expansion.
+Portfolio hygiene baseline created on 2026-05-26 after the 100-repo HUMMBL repository expansion (originally on Gitea; Gitea since retired — SF-023).
 
 ## Governance
 
-- Maintained under HUMMBL Gitea governance on Anvil.
+- Maintained under HUMMBL governance; canonical repo is github.com/hummbl-io/hummbl-ani.
 - Changes should use branches, pull requests, and bus receipts for consequential updates.
 - Do not add secrets, credentials, private keys, or unreviewed vendor code.
 
